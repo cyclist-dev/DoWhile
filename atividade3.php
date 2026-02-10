@@ -1,5 +1,6 @@
 <form action="" method="post">
-<input type="text" name="x">Digite um número:</input> <br><br>
+    Digite um número:<br><br>
+    <input type="text" name="x"><br><br>
 <input type="submit" value="CONTAR">
 </form>
 
